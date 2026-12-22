@@ -1,0 +1,4 @@
+| Model   | Architecture                                                                                                                                        |   Parameters |   Test accuracy (%) |
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------|-------------:|--------------------:|
+| A       | Conv(4, 5x5) → MaxPool → Conv(10, 5x5) → MaxPool → Flatten(160) → Dense(100) → Dense(10)                                                            |        18224 |               98.75 |
+| B       | Conv(28, 3x3, same) → BN → MaxPool → Conv(32, 3x3, same) → BN → MaxPool → Conv(64, 3x3, same) → BN → Conv(92, 3x3, same) → BN → GAP(92) → Dense(10) |        81750 |               99.27 |

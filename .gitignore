@@ -1,0 +1,29 @@
+# only the four homeworks are published: anything else in this folder stays local
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/Homework_1/
+!/Homework_2/
+!/Homework_3/
+!/Homework_4/
+
+# datasets: see README for the download links
+/Homework_1/ling-spam/
+/Homework_1/*.tar.gz
+/Homework_2/data/
+/Homework_3/api-call-traces/
+
+# assignment texts, scratch and submission files
+/Homework_*/*.pdf
+/Homework_3/tmp.ipynb
+/Homework_4/mnist_benchmarks.ipynb
+/Homework_4/Ass04.zip
+
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.claude/
+.mcp.json
+._*
+desktop.ini
